@@ -1,0 +1,3 @@
+([('game',
+   '/Users/kumaramrendram/Desktop/MCA/sem 3/DAA/Lab/Game/dist/game',
+   'EXECUTABLE')],)
